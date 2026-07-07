@@ -1,0 +1,26 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'air' }}";
+@import "minimal-mistakes";
+
+body {
+  background-color: #fff2f9;
+}
+
+.masthead {
+  background: linear-gradient(90deg, #ff66b3 0%, #ff8fd1 50%, #c083ff 100%);
+}
+
+.greedy-nav a {
+  color: #7a0f63;
+}
+
+.greedy-nav .visible-links a:before {
+  background: #7a0f63;
+}
+
+.page__content a {
+  color: #d81b86;
+}
